@@ -1,21 +1,40 @@
-<svg width="960" height="84" viewBox="0 0 960 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="96" viewBox="0 0 960 96" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fbg" x1="0" y1="0" x2="960" y2="84" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="960" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A16"/>
       <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060A16"/>
     </linearGradient>
     <linearGradient id="fline" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="glowWave" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+    </linearGradient>
   </defs>
-  <rect width="960" height="84" rx="10" fill="url(#fbg)"/>
+  <rect width="960" height="96" rx="12" fill="url(#fbg)"/>
   <line x1="20" y1="1.5" x2="940" y2="1.5" stroke="url(#fline)" stroke-width="2"/>
-  <path d="M0 64 Q 240 40 480 62 T 960 56 L 960 84 L 0 84 Z" fill="url(#fline)" opacity="0.10"/>
-  <text x="480" y="42" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.3">Always learning, experimenting, and building something useful.</text>
-  <text x="480" y="64" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" letter-spacing="1.2">RAFIUL IADAYEN  •  DIU CSE (72_C)  •  BANGLADESH</text>
+  <path fill="url(#glowWave)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,72 Q240,48 480,70 T960,64 L960,96 L0,96 Z;
+              M0,62 Q240,84 480,56 T960,72 L960,96 L0,96 Z;
+              M0,72 Q240,48 480,70 T960,64 L960,96 L0,96 Z"/>
+  </path>
+  <path fill="none" stroke="url(#fline)" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,72 Q240,48 480,70 T960,64;
+              M0,62 Q240,84 480,56 T960,72;
+              M0,72 Q240,48 480,70 T960,64"/>
+  </path>
+  <text x="480" y="42" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.4">Always learning, experimenting, and building something useful.</text>
+  <text x="480" y="62" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" letter-spacing="1.8">
+    RAFIUL IADAYEN  •  DIU CSE (72_C)  •  BANGLADESH
+    <animate attributeName="fill" values="#22D3EE;#60A5FA;#A78BFA;#22D3EE" dur="5s" repeatCount="indefinite"/>
+  </text>
 </svg>
