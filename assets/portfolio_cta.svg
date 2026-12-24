@@ -1,0 +1,50 @@
+<svg width="960" height="106" viewBox="0 0 960 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="960" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07192D"/>
+      <stop offset="50%" stop-color="#0F1F3E"/>
+      <stop offset="100%" stop-color="#1E1338"/>
+    </linearGradient>
+    <linearGradient id="pborder" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="btnG" x1="0" y1="0" x2="210" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="102" rx="14" fill="url(#pbg)" stroke="url(#pborder)" stroke-width="2"/>
+
+  <!-- Subtle animated shine sweep across whole banner -->
+  <rect x="0" y="2" width="180" height="102" fill="url(#sweep)">
+    <animateTransform attributeName="transform" type="translate" values="-200 0; 1020 0" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Live pulsing badge -->
+  <rect x="28" y="22" width="82" height="22" rx="11" fill="#06283D" stroke="#22D3EE" stroke-opacity="0.7"/>
+  <circle cx="42" cy="33" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="75" y="37" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">LIVE</text>
+
+  <!-- Title & URL -->
+  <text x="122" y="39" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.4">Interactive 3D Portfolio Website</text>
+  <text x="28" y="70" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="13">Three.js 3D Tunnel  •  Sound Effects  •  Interactive LUMI Bot  •  Drag-to-Spin 3D Sphere</text>
+  <text x="28" y="90" fill="#22D3EE" font-family="Consolas, monospace" font-size="12" font-weight="700">https://rafiulshawon2-jpg.github.io/</text>
+
+  <!-- Right CTA Button -->
+  <g transform="translate(722, 29)">
+    <rect x="0" y="0" width="210" height="48" rx="24" fill="url(#btnG)">
+      <animate attributeName="opacity" values="1;0.86;1" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="105" y="30" text-anchor="middle" fill="#04101F" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="0.4">OPEN PORTFOLIO →</text>
+  </g>
+</svg>
