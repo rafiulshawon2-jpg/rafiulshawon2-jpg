@@ -14,6 +14,7 @@
 
 <!-- Quick Social & Contact Bar -->
 <p>
+  <a href="https://rafiulshawon2-jpg.github.io/"><img src="https://img.shields.io/badge/Live_3D_Portfolio-Visit_Site-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=0B1120" alt="Live 3D Portfolio" /></a>
   <a href="https://github.com/rafiulshawon2-jpg"><img src="https://img.shields.io/badge/GitHub-rafiulshawon2--jpg-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
   <a href="https://www.facebook.com/rafiulyadayenshawon"><img src="https://img.shields.io/badge/Facebook-Rafiul_Iadayen-0B1120?style=for-the-badge&logo=facebook&logoColor=3B82F6" alt="Facebook" /></a>
   <a href="https://www.facebook.com/TecticBd/"><img src="https://img.shields.io/badge/TecTic_BD-Gadget_Store-0B1120?style=for-the-badge&logo=shopify&logoColor=22D3EE" alt="TecTic BD Facebook Page" /></a>
@@ -28,6 +29,8 @@
 
 <!-- Animated 3D Cube + Updated X/Y/Z Axis + Gyroscope + Waveform HUD -->
 <img src="./assets/hero_3d.svg" alt="Animated 3D X, Y, Z Coordinate Cube, Gyroscope, and Audio Waveform HUD" width="100%" />
+
+<p><sub>Want real sound effects, WebGL 3D tunnel intro, interactive LUMI bot &amp; drag-to-spin sphere? &rarr; <a href="https://rafiulshawon2-jpg.github.io/"><strong>Launch Interactive 3D Portfolio</strong></a></sub></p>
 
 </div>
 
@@ -240,6 +243,7 @@
 <div align="center">
   <h3>Connect With Me</h3>
   <p>
+    <a href="https://rafiulshawon2-jpg.github.io/"><img src="https://img.shields.io/badge/3D_Portfolio-Live_Site-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=0B1120" alt="Live 3D Portfolio" /></a>
     <a href="https://github.com/rafiulshawon2-jpg"><img src="https://img.shields.io/badge/GitHub-rafiulshawon2--jpg-060A16?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
     <a href="https://www.facebook.com/rafiulyadayenshawon"><img src="https://img.shields.io/badge/Facebook-Rafiul_Iadayen-060A16?style=for-the-badge&logo=facebook&logoColor=3B82F6" alt="Facebook" /></a>
     <a href="https://www.facebook.com/TecticBd/"><img src="https://img.shields.io/badge/TecTic_BD-Gadget_E--Commerce-060A16?style=for-the-badge&logo=shopify&logoColor=22D3EE" alt="TecTic BD" /></a>
