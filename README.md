@@ -5,6 +5,13 @@
 
 <br />
 
+<!-- ================= UNMISSABLE LIVE 3D PORTFOLIO CTA ================= -->
+<a href="https://rafiulshawon2-jpg.github.io/">
+  <img src="./assets/portfolio_cta.svg" alt="Open Live Interactive 3D Portfolio at https://rafiulshawon2-jpg.github.io/" width="100%" />
+</a>
+
+<br />
+
 <!-- Animated Typing Tagline (clean labels, no section code) -->
 <a href="https://github.com/rafiulshawon2-jpg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+Practical+Technology+Through+Code%2C+AI+%26+Innovation.;BSc+in+CSE+%40+Daffodil+International+University;Founder+%40+TecTic+BD+%E2%80%94+Tech+Gadget+E-Commerce;Exploring+Software%2C+AI+%26+Robotics" alt="Animated Typing Tagline" />
