@@ -34,7 +34,7 @@
   </path>
   <text x="480" y="42" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.4">Always learning, experimenting, and building something useful.</text>
   <text x="480" y="62" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" letter-spacing="1.8">
-    RAFIUL IADAYEN  •  DIU CSE (72_C)  •  BANGLADESH
+    RAFIUL IADAYEN  •  DIU CSE  •  TECTIC BD  •  BANGLADESH
     <animate attributeName="fill" values="#22D3EE;#60A5FA;#A78BFA;#22D3EE" dur="5s" repeatCount="indefinite"/>
   </text>
 </svg>
