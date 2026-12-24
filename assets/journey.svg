@@ -1,82 +1,106 @@
-<svg width="960" height="190" viewBox="0 0 960 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="196" viewBox="0 0 960 196" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A16"/>
       <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060A16"/>
     </linearGradient>
-    <linearGradient id="line" x1="80" y1="72" x2="880" y2="72" gradientUnits="userSpaceOnUse">
+    <linearGradient id="line" x1="80" y1="74" x2="880" y2="74" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22D3EE"/>
       <stop offset="50%" stop-color="#3B82F6"/>
       <stop offset="100%" stop-color="#8B5CF6"/>
     </linearGradient>
-    <linearGradient id="cardBorder" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="958" height="188" rx="14" fill="url(#bg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="957" height="193" rx="14" fill="url(#bg)" stroke="url(#line)" stroke-width="1.3" stroke-opacity="0.55"/>
 
-  <!-- Connecting line -->
-  <line x1="90" y1="70" x2="870" y2="70" stroke="url(#line)" stroke-width="2.5" stroke-dasharray="4 3" opacity="0.7"/>
-  <line x1="90" y1="70" x2="870" y2="70" stroke="url(#line)" stroke-width="1.5" opacity="0.9"/>
+  <text x="480" y="28" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" letter-spacing="2.8" font-weight="700">3D WORKFLOW PIPELINE • X → Y → Z</text>
 
-  <!-- Step 01 -->
-  <g transform="translate(88, 70)">
+  <!-- Base track & animated flowing dashes -->
+  <line x1="88" y1="74" x2="872" y2="74" stroke="url(#line)" stroke-width="3" opacity="0.35"/>
+  <line x1="88" y1="74" x2="872" y2="74" stroke="url(#line)" stroke-width="2" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" values="36;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <!-- Moving energy pulse -->
+  <rect x="88" y="72.5" width="90" height="3" rx="1.5" fill="url(#pulse)">
+    <animateTransform attributeName="transform" type="translate" values="-90 0; 784 0" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Steps with pulsing 3D halo rings -->
+  <g transform="translate(88, 74)">
+    <circle r="27" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#22D3EE" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#22D3EE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">01</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Identify</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Real-world</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">problems</text>
+    <text x="0" y="5" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="13" font-weight="700">01</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Identify</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Real-world</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">problems</text>
   </g>
 
-  <!-- Step 02 -->
-  <g transform="translate(245, 70)">
+  <g transform="translate(245, 74)">
+    <circle r="27" fill="none" stroke="#28C3F3" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#28C3F3" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#28C3F3" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">02</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Plan</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Software &amp; HW</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">solutions</text>
+    <text x="0" y="5" text-anchor="middle" fill="#28C3F3" font-family="Consolas, monospace" font-size="13" font-weight="700">02</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Plan</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Software &amp; HW</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">solutions</text>
   </g>
 
-  <!-- Step 03 -->
-  <g transform="translate(402, 70)">
+  <g transform="translate(402, 74)">
+    <circle r="27" fill="none" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#3B82F6" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#3B82F6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">03</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Research</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Tools, stacks</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">&amp; components</text>
+    <text x="0" y="5" text-anchor="middle" fill="#60A5FA" font-family="Consolas, monospace" font-size="13" font-weight="700">03</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Research</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Tools, stacks</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">&amp; components</text>
   </g>
 
-  <!-- Step 04 -->
-  <g transform="translate(558, 70)">
+  <g transform="translate(558, 74)">
+    <circle r="27" fill="none" stroke="#5B72F6" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#5B72F6" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#738BFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">04</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Prototype</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Build working</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">MVPs &amp; circuits</text>
+    <text x="0" y="5" text-anchor="middle" fill="#738BFF" font-family="Consolas, monospace" font-size="13" font-weight="700">04</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Prototype</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Build working</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">MVPs &amp; circuits</text>
   </g>
 
-  <!-- Step 05 -->
-  <g transform="translate(715, 70)">
+  <g transform="translate(715, 74)">
+    <circle r="27" fill="none" stroke="#7664F6" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#7664F6" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#8C7CFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">05</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Test &amp; Refine</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Iterate from</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">real feedback</text>
+    <text x="0" y="5" text-anchor="middle" fill="#8C7CFF" font-family="Consolas, monospace" font-size="13" font-weight="700">05</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Test &amp; Refine</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Iterate from</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">real feedback</text>
   </g>
 
-  <!-- Step 06 -->
-  <g transform="translate(872, 70)">
+  <g transform="translate(872, 74)">
+    <circle r="27" fill="none" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="22;31;22" dur="2.6s" begin="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.65;0;0.65" dur="2.6s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
     <circle r="22" fill="#0B1120" stroke="#8B5CF6" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#A78BFA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">06</text>
-    <text x="0" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">Learn &amp; Grow</text>
-    <text x="0" y="61" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Practical CS</text>
-    <text x="0" y="76" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">implementation</text>
+    <text x="0" y="5" text-anchor="middle" fill="#A78BFA" font-family="Consolas, monospace" font-size="13" font-weight="700">06</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Learn &amp; Grow</text>
+    <text x="0" y="62" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Practical CS</text>
+    <text x="0" y="77" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">implementation</text>
   </g>
-
-  <!-- subtle header label -->
-  <text x="480" y="25" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" letter-spacing="2.5" font-weight="600">DEVELOPMENT WORKFLOW</text>
 </svg>
